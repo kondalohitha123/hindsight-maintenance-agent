@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Hindsight test",
+      "type": "shell",
+      "command": "${workspaceFolder}\\run.bat",
+      "presentation": { "reveal": "always", "panel": "new", "focus": true },
+      "runOptions": { "runOn": "folderOpen" },
+      "problemMatcher": []
+    }
+  ]
+}
