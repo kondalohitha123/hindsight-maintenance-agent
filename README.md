@@ -31,7 +31,7 @@ Copy .env.example to .env and fill in both keys.
 Run:
 .\run_app.bat
 
-This creates the virtual environment, installs the libraries, loads 10 sample incidents into memory once, and opens the app at http://localhost:8501.
+
 
 Project structure
 agent.py             Hindsight retain/recall/reflect + Groq diagnosis
